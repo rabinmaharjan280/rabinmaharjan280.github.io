@@ -58,8 +58,7 @@ I'm a hardworking and detail-oriented professional with experience in **administ
 ---
 
 ## 📫 Contact Me
-- 📧 Email: *Add your email here*
-- 💼 LinkedIn: *Add your profile link here*
+- 📧 Email: *rabin.maharjan2802gmail.com*
 - 🌍 Location: United States
 
 ---
